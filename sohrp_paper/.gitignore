@@ -1,0 +1,8 @@
+# Saidas das rodadas (regeneradas pelos scripts; ver README.md)
+cache/
+seed/
+logs/
+valida_exp*/
+placebo/cache/
+placebo/results/
+out/

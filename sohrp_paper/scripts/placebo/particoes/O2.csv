@@ -1,0 +1,159 @@
+ticker,label
+ABCB4,Consumo Cíclico
+ABEV3,Utilidade Pública
+AGRO3,Consumo Cíclico
+ALOS3,Financeiro
+ALPA4,Consumo Cíclico
+ALUP11,Consumo não Cíclico
+AMOB3,Consumo Cíclico
+ANIM3,"Petróleo, Gás e Biocombustíveis"
+ARML3,Tecnologia da Informação
+ASAI3,Financeiro
+AUAU3,Consumo Cíclico
+AURE3,Tecnologia da Informação
+AXIA3,Financeiro
+AXIA6,Consumo Cíclico
+AXIA7,Comunicações
+AZZA3,Consumo Cíclico
+B3SA3,Materiais Básicos
+BBAS3,Utilidade Pública
+BBDC3,Bens Industriais
+BBDC4,Financeiro
+BBSE3,Consumo não Cíclico
+BEEF3,Materiais Básicos
+BHIA3,Utilidade Pública
+BLAU3,Consumo Cíclico
+BMOB3,Consumo não Cíclico
+BPAC11,Materiais Básicos
+BRAP4,"Petróleo, Gás e Biocombustíveis"
+BRAV3,Saúde
+BRBI11,Tecnologia da Informação
+BRKM5,Utilidade Pública
+BRSR6,Utilidade Pública
+CAML3,Consumo não Cíclico
+CASH3,Materiais Básicos
+CBAV3,Tecnologia da Informação
+CEAB3,Consumo Cíclico
+CMIG4,"Petróleo, Gás e Biocombustíveis"
+CMIN3,Consumo Cíclico
+COGN3,Consumo não Cíclico
+CPFE3,Consumo Cíclico
+CPLE3,Materiais Básicos
+CSAN3,Consumo Cíclico
+CSMG3,Utilidade Pública
+CSNA3,Consumo Cíclico
+CURY3,Saúde
+CVCB3,Bens Industriais
+CXSE3,Bens Industriais
+CYRE3,Bens Industriais
+CYRE4,Consumo Cíclico
+DESK3,Bens Industriais
+DIRR3,Utilidade Pública
+DXCO3,Materiais Básicos
+ECOR3,"Petróleo, Gás e Biocombustíveis"
+EGIE3,Utilidade Pública
+EMBJ3,Comunicações
+ENEV3,Materiais Básicos
+ENGI11,Consumo Cíclico
+EQTL3,Consumo Cíclico
+EVEN3,Consumo Cíclico
+EZTC3,Financeiro
+FESA4,Consumo Cíclico
+FLRY3,Bens Industriais
+FRAS3,Consumo Cíclico
+GFSA3,Utilidade Pública
+GGBR4,Utilidade Pública
+GGPS3,Consumo não Cíclico
+GMAT3,Consumo Cíclico
+GOAU4,Bens Industriais
+GRND3,Consumo Cíclico
+GUAR3,Consumo Cíclico
+HAPV3,Consumo não Cíclico
+HBOR3,Utilidade Pública
+HBSA3,Consumo Cíclico
+HYPE3,Financeiro
+IGTI11,Saúde
+INTB3,Bens Industriais
+IRBR3,Bens Industriais
+ISAE4,Bens Industriais
+ITSA4,Consumo Cíclico
+ITUB4,Financeiro
+JHSF3,Bens Industriais
+JSLG3,Materiais Básicos
+KEPL3,Consumo Cíclico
+KLBN11,Consumo não Cíclico
+LAVV3,Consumo Cíclico
+LEVE3,Materiais Básicos
+LJQQ3,Financeiro
+LOGG3,Consumo não Cíclico
+LREN3,Financeiro
+LWSA3,Financeiro
+MBRF3,"Petróleo, Gás e Biocombustíveis"
+MDIA3,Financeiro
+MDNE3,Bens Industriais
+MGLU3,Utilidade Pública
+MILS3,Saúde
+MOTV3,Financeiro
+MOVI3,Materiais Básicos
+MRVE3,"Petróleo, Gás e Biocombustíveis"
+MULT3,"Petróleo, Gás e Biocombustíveis"
+MYPK3,Materiais Básicos
+NATU3,Consumo Cíclico
+ODPV3,Consumo Cíclico
+ONCO3,Financeiro
+ORVR3,Consumo não Cíclico
+PCAR3,Consumo Cíclico
+PETR3,Utilidade Pública
+PETR4,Financeiro
+PGMN3,Consumo Cíclico
+PLPL3,Materiais Básicos
+PNVL3,Saúde
+POMO4,Utilidade Pública
+POSI3,Utilidade Pública
+PRIO3,Bens Industriais
+PRNR3,Bens Industriais
+PSSA3,Saúde
+QUAL3,Materiais Básicos
+RADL3,Utilidade Pública
+RAIL3,Utilidade Pública
+RAIZ4,"Petróleo, Gás e Biocombustíveis"
+RANI3,Bens Industriais
+RAPT4,Consumo Cíclico
+RCSL3,Financeiro
+RCSL4,Consumo Cíclico
+RDOR3,"Petróleo, Gás e Biocombustíveis"
+RECV3,Consumo Cíclico
+RENT3,Saúde
+RENT4,Comunicações
+SANB11,Consumo Cíclico
+SAPR11,Bens Industriais
+SBFG3,Consumo não Cíclico
+SBSP3,Saúde
+SEER3,Financeiro
+SIMH3,Consumo Cíclico
+SLCE3,Bens Industriais
+SMFT3,Tecnologia da Informação
+SMTO3,Saúde
+SOJA3,Bens Industriais
+SUZB3,Financeiro
+SYNE3,Consumo Cíclico
+TAEE11,Financeiro
+TEND3,Consumo não Cíclico
+TFCO4,Bens Industriais
+TGMA3,Bens Industriais
+TIMS3,Utilidade Pública
+TOTS3,Consumo Cíclico
+TTEN3,Tecnologia da Informação
+TUPY3,Consumo não Cíclico
+UGPA3,Materiais Básicos
+UNIP6,Consumo Cíclico
+USIM5,Saúde
+VALE3,Financeiro
+VAMO3,Consumo Cíclico
+VBBR3,Consumo não Cíclico
+VIVA3,Financeiro
+VIVT3,Consumo Cíclico
+VLID3,Materiais Básicos
+VULC3,Consumo Cíclico
+WEGE3,Financeiro
+YDUQ3,Saúde
