@@ -89,7 +89,7 @@ def rotulos(p):
 # fig6: tabela de contingencia setor real x bloco atribuido, para quatro particoes
 fig, axs = plt.subplots(2, 2, figsize=(8.2, 8.0), sharey=True)
 for ax, (p, tit) in zip(axs.flat, [("real", "EX: exchange sectors"), ("D50", "D50: 50% relabelled"),
-                                   ("P1", "P1: random permutation"), ("O1", "O1: orthogonal")]):
+                                   ("P1", "P1: random permutation"), ("O1", "O1: sector-balanced")]):
     f = rotulos(p)
     ct = pd.crosstab(real, f).reindex(index=ordem, columns=ordem, fill_value=0)
     ax.imshow(ct.values, cmap="Blues", vmin=0, vmax=20, aspect="equal")
@@ -117,7 +117,7 @@ DESC = {"P0": ("EX", "official exchange classification"),
         "D25": ("D25", "dial, 25\\,\\%"),
         "D50": ("D50", "dial, 50\\,\\%"), "D75": ("D75", "dial, 75\\,\\%"),
         "P1": ("P1", "random permutation, seed 1"), "P2": ("P2", "seed 2"), "P3": ("P3", "seed 3"),
-        "O1": ("O1", "orthogonal, seed 101"),
+        "O1": ("O1", "sector-balanced, seed 101"),
         "O2": ("O2", "seed 102"), "O3": ("O3", "seed 103")}
 lin = []
 for k in ["P0", "D25", "D50", "D75", "P1", "P2", "P3", "O1", "O2", "O3"]:
@@ -218,8 +218,8 @@ open(os.path.join(TAB, "tab4-placebo.tex"), "w", encoding="utf-8").write(r"""\be
 mean over the 17 windows (medium regime: the 6 windows from 1.2 to 2.0 years) of the measure of the
 block-graph variant minus that of the global-graph variant with the same objective. Turnover, Gini
 and Sectoral Gini index: means over the 89 portfolios of each window; volatility and Sharpe ratio:
-composed series. P and O: means of the three random and the three orthogonal partitions. Last three
-columns: EX minus orthogonal, the number of windows in which the EX partition is more favourable
+composed series. P and O: means of the three random and the three sector-balanced partitions. Last three
+columns: EX minus O, the number of windows in which the EX partition is more favourable
 (higher Sharpe ratio, lower otherwise), and the $p$-value of a Wilcoxon signed-rank test over the
 windows, which overstates the evidence because the windows overlap (Section~\ref{subsec:tests}).}
 \label{tab:placebo}
@@ -227,7 +227,7 @@ windows, which overstates the evidence because the windows overlap (Section~\ref
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrrrrrrr}
 \toprule
- & \multicolumn{6}{c}{effect of the block graph, by partition} & \multicolumn{3}{c}{EX $-$ orthogonal} \\
+ & \multicolumn{6}{c}{effect of the block graph, by partition} & \multicolumn{3}{c}{EX $-$ O} \\
 \cmidrule(lr){2-7}\cmidrule(lr){8-10}
 Measure & EX & D25 & D50 & D75 & P & O & mean & EX better & $p$ \\
 \midrule
